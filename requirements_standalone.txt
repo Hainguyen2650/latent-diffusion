@@ -1,0 +1,8 @@
+# Requirements for Standalone LDM Inpainting
+# Install with: pip install -r requirements_standalone.txt
+
+torch>=1.9.0
+numpy>=1.19.0
+Pillow>=8.0.0
+einops>=0.3.0
+tqdm>=4.60.0
